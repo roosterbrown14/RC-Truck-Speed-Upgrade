@@ -1,0 +1,15 @@
+pid,file,kind,printable,qty,description
+S01,S01_chassis_plate_reference_provisional.stl,stock,no,1,"Chassis plate (reference, provisional)"
+S02,S02_diff_gearbox_housing_reference.stl,stock,no,2,Diff / gearbox housing (reference)
+S03,S03_driveshaft_dogbone_reference.stl,stock,no,4,Driveshaft / dogbone (reference)
+S04,S04_lower_suspension_arm_reference.stl,stock,no,4,Lower suspension arm (reference)
+S05,S05_oil_filled_aluminium_shock_reference_lai.stl,stock,no,4,"Oil-filled aluminium shock (reference, laid down)"
+S06,S06_shock_tower_reference.stl,stock,no,2,Shock tower (reference)
+S07,S07_centre_driveshaft_reference.stl,stock,no,1,Centre driveshaft (reference)
+S08,S08_steering_servo_reference_spec_unknown.stl,stock,no,1,"Steering servo (reference, spec unknown)"
+T01,T01_tyre_85_x_38_stock_monster_truck.stl,tire,no,4,Tyre 85 x 38 (stock monster-truck)
+S09,S09_wheel_rim_reference.stl,stock,no,4,Wheel rim (reference)
+S10,S10_stock_2840_4000kv_deerc_1611.stl,stock,no,1,Stock 2840 4000KV (DEERC 1611)
+S11,S11_stock_45_a_waterproof_esc.stl,stock,no,1,Stock 45 A waterproof ESC
+S12,S12_stock_2s_7_4_v_2000_mah_li_ion_x2_suppli.stl,stock,no,1,Stock 2S 7.4 V 2000 mAh Li-ion (x2 supplied)
+B01,B01_body_shell_baseline.stl,shell,no,1,Body shell: baseline
