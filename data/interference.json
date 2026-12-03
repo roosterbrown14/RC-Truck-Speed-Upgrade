@@ -1,0 +1,26 @@
+{
+ "stock": {
+  "pairs_checked": 25,
+  "interferences": [],
+  "watertight_parts": 31,
+  "parts": 31
+ },
+ "budget": {
+  "pairs_checked": 32,
+  "interferences": [],
+  "watertight_parts": 35,
+  "parts": 35
+ },
+ "intermediate": {
+  "pairs_checked": 40,
+  "interferences": [],
+  "watertight_parts": 37,
+  "parts": 37
+ },
+ "performance": {
+  "pairs_checked": 48,
+  "interferences": [],
+  "watertight_parts": 41,
+  "parts": 41
+ }
+}

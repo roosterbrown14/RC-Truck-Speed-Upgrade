@@ -1,0 +1,250 @@
+{
+ "aero": {
+  "baseline_front": {
+   "file": "shell_baseline_front_half",
+   "extents": [
+    205.0,
+    150.0,
+    75.3
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 55.1
+  },
+  "baseline_rear": {
+   "file": "shell_baseline_rear_half",
+   "extents": [
+    205.0,
+    150.0,
+    77.0
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 61.6
+  },
+  "streamlined_front": {
+   "file": "shell_streamlined_front_half",
+   "extents": [
+    205.0,
+    152.0,
+    67.1
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 35.2
+  },
+  "streamlined_rear": {
+   "file": "shell_streamlined_rear_half",
+   "extents": [
+    202.1,
+    152.0,
+    68.0
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 38.6
+  },
+  "low_drag_front": {
+   "file": "shell_low_drag_front_half",
+   "extents": [
+    200.0,
+    155.0,
+    56.0
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 36.9
+  },
+  "low_drag_rear": {
+   "file": "shell_low_drag_rear_half",
+   "extents": [
+    198.0,
+    155.0,
+    58.0
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 38.9
+  },
+  "teardrop_front": {
+   "file": "shell_teardrop_front_half",
+   "extents": [
+    230.0,
+    158.0,
+    65.2
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 70.9
+  },
+  "teardrop_rear": {
+   "file": "shell_teardrop_rear_half",
+   "extents": [
+    230.0,
+    165.0,
+    65.2
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 70.2
+  },
+  "joiner": {
+   "file": "shell_joiner_strip",
+   "extents": [
+    60.0,
+    12.0,
+    1.6
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 1.1
+  }
+ },
+ "motor": {
+  "fan_mount_28mm": {
+   "file": "fan_mount_28mm_can",
+   "extents": [
+    41.5,
+    34.0,
+    34.0
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 5.2
+  },
+  "fan_mount_36mm": {
+   "file": "fan_mount_36mm_can",
+   "extents": [
+    49.5,
+    42.0,
+    34.0
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 6.0
+  },
+  "esc_plate": {
+   "file": "esc_mounting_plate",
+   "extents": [
+    60.0,
+    45.0,
+    3.0
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 7.6
+  },
+  "motor_adapter": {
+   "file": "motor_adapter_3660_to_1-14",
+   "extents": [
+    55.0,
+    45.0,
+    4.0
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 9.2
+  },
+  "battery_tray_3s2200": {
+   "file": "battery_tray_3s_2200",
+   "extents": [
+    109.8,
+    38.8,
+    14.0
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 11.1
+  },
+  "battery_tray_3s3300": {
+   "file": "battery_tray_3s_3300_hv",
+   "extents": [
+    142.8,
+    51.8,
+    14.0
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 16.6
+  }
+ },
+ "chassis": {
+  "telemetry_box": {
+   "file": "telemetry_box",
+   "extents": [
+    72.0,
+    60.0,
+    26.0
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 16.5
+  },
+  "telemetry_lid": {
+   "file": "telemetry_lid",
+   "extents": [
+    72.0,
+    46.0,
+    3.8
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 6.8
+  },
+  "gps_mast": {
+   "file": "gps_mast",
+   "extents": [
+    62.4,
+    28.0,
+    28.0
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 8.3
+  },
+  "post_extension": {
+   "file": "body_post_extension_20mm",
+   "extents": [
+    20.0,
+    8.0,
+    8.0
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 0.7
+  },
+  "wing": {
+   "file": "rear_wing_180mm",
+   "extents": [
+    182.4,
+    51.0,
+    22.0
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 11.4
+  },
+  "wing_mount": {
+   "file": "rear_wing_upright",
+   "extents": [
+    45.0,
+    18.0,
+    12.0
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 2.6
+  },
+  "cable_clip": {
+   "file": "cable_clip_6mm",
+   "extents": [
+    16.0,
+    8.7,
+    8.0
+   ],
+   "watertight": true,
+   "fits_245": true,
+   "volume_cm3": 0.4
+  }
+ }
+}

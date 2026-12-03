@@ -1,0 +1,5 @@
+shell,Cd_assumed,frontal_area_m2_CAD,CdA_m2,drag_50kmh_N,drag_100kmh_N,power_100kmh_W_aero_only
+baseline,0.9,0.024,0.02157,2.5,9.99,277.4
+streamlined,0.62,0.0187,0.01161,1.34,5.37,149.3
+low_drag,0.48,0.0152,0.00727,0.84,3.37,93.5
+teardrop,0.38,0.0164,0.00624,0.72,2.89,80.3
