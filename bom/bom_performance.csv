@@ -1,0 +1,10 @@
+Part ID,Component,Description,Dimensions (mm),Material,Qty,Unit cost (CAD),Total cost (CAD),Supplier,Product link,Manufacturing / purchasing notes
+U01,Motor,"Hobbywing QuicRun 3660SL G2 3700KV (2-3S, 5 mm shaft, ~250 g)",-,-,1,75.00,75.00,Hobbywing dealers,https://www.cmldistribution.co.uk/product/HW30404501/hobbywing-quicrun-3660sl-3700kv-g2-motor-black,
+U02,ESC,"Hobbywing EzRun MAX10 G2 80 A (2-3S, 120 g, fan)",-,-,1,110.00,110.00,Hobbywing dealers,https://www.hobbywing.com/en/products/ezrun-max10-g2260,
+U03,3S HV LiPo,11.4 V 3300 mAh 60C HV hard case,-,-,2,55.00,110.00,Amazon.ca,,Larger tray printed
+U04,Motor adapter,"Printed PETG/ASA prototype, then aluminium plate (MEASURE both patterns)",-,-,1,15.00,15.00,local machine shop,,
+U05,Pinion,5 mm bore pinion in the stock module (MEASURE module),-,-,1,10.00,10.00,,,
+U06,Metal diff gears + CVD/heavy dogbones,Upgrade if available for this chassis; otherwise a purpose-built platform,-,-,1,60.00,60.00,DEERC parts / aftermarket,,Unverified availability
+U07,Balanced belted on-road tyres,"~80 mm, pre-glued, balanced with putty",-,-,4,12.00,48.00,hobby shop,,
+U08,Shocks / springs,"Stiffer springs + thicker oil, lowered ride height 8 mm",-,-,1,25.00,25.00,,,
+U09,Charger + telemetry + GPS + teardrop shell + wing,,-,-,1,110.00,110.00,,,

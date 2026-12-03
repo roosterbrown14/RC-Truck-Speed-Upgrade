@@ -1,0 +1,9 @@
+Part ID,Component,Description,Dimensions (mm),Material,Qty,Unit cost (CAD),Total cost (CAD),Supplier,Product link,Manufacturing / purchasing notes
+U01,Motor,Surpass Hobby KK2845 3800KV sensorless (3.175 mm shaft; M3 at 16/19 mm per listings: MEASURE stock mount),-,-,1,35.00,35.00,Amazon.ca / HobbyKing,https://hobbyking.com/rocket-surpass-kk2845-5900kv-1-12-14th-scale-waterproof-car-truck-sensorless-brushless-motor.html,
+U02,ESC,"Hobbywing QuicRun WP 10BL60 G2 (60 A, 2-3S, waterproof)",-,-,1,70.00,70.00,Hobbywing dealers,https://www.hobbywing.com/en/products/quicrunwp10bl60g2,
+U03,3S LiPo pack,11.1 V 2200 mAh 50C hard case,-,-,2,32.00,64.00,Amazon.ca,,
+U04,On-road tyres,"Belted on-road / speed-run tyres, ~80 mm, on wheels with the stock hex (MEASURE hex size)",-,-,4,9.00,36.00,hobby shop,,Belted tyres resist ballooning
+U05,Pinion + spur,Gearing for ~5.4:1 total in the stock module (MEASURE),-,-,1,15.00,15.00,DEERC parts / generic,,
+U06,Motor fan,30 x 30 x 10 mm 5 V fan + printed clamp,-,-,1,6.00,6.00,Amazon.ca,,
+U07,Charger + telemetry + GPS,as budget,-,-,1,95.00,95.00,,,
+U08,Low-drag shell,"printed buck -> vacuum-formed 0.75 mm polycarbonate, or printed PETG",-,-,1,12.00,12.00,printed / Lexan sheet,,
