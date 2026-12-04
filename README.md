@@ -1,7 +1,7 @@
 # RC Truck Speed Upgrade: DEERC 1/14 brushless 4x4, 50 km/h toward 100 km/h
 
 An engineering feasibility study of upgrading a commercially available DEERC 1/14 brushless 4x4 monster truck (advertised
-~50 km/h, supplied with two Li-ion packs) toward a **100 km/h design target**. The 100 km/h figure is an engineering
+about 50 km/h, supplied with two Li-ion packs) toward a **100 km/h design target**. The 100 km/h figure is an engineering
 objective, **not a guaranteed or demonstrated speed**.
 
 > **Status: analytical study.** No vehicle has been built, measured or tested for this repository. All speeds,
@@ -15,9 +15,9 @@ objective, **not a guaranteed or demonstrated speed**.
 | Configuration | Theoretical gearing speed | **Realistic speed** (band) | Main limit | Upgrade cost (CAD) |
 |---|---|---|---|---|
 | Stock | 70.8 km/h | **50 km/h** (42-53) | power vs drag | 0 |
-| Budget: 3S LiPo, streamlined shell, taller pinion | 128 km/h | **82 km/h** (73-96) | stock 62 W motor heat | ~95 |
-| Intermediate: 2845 3800 KV, 60 A ESC, low-drag shell, on-road tyres | 134 km/h | **109 km/h** (101-111) | power vs drag | ~235 |
-| Higher performance: 3660 3700 KV, 80 A ESC, 3S HV, teardrop shell | 158 km/h | **129 km/h** (121-131) | power vs drag | ~420 |
+| Budget: 3S LiPo, streamlined shell, taller pinion | 128 km/h | **82 km/h** (73-96) | stock 62 W motor heat | about 95 |
+| Intermediate: 2845 3800 KV, 60 A ESC, low-drag shell, on-road tyres | 134 km/h | **109 km/h** (101-111) | power vs drag | about 235 |
+| Higher performance: 3660 3700 KV, 80 A ESC, 3S HV, teardrop shell | 158 km/h | **129 km/h** (121-131) | power vs drag | about 420 |
 
 **Conclusion:** the electrical power for 100 km/h is achievable on 3S with a good shell. The original monster-truck
 chassis, with its tyres, high CG, short wheelbase and 62 W-class drivetrain, is a good platform up to roughly
@@ -93,9 +93,9 @@ Firmware: see [telemetry/README.md](telemetry/README.md) (ESP32 core, compile-ch
 
 | Configuration | Purchased (CAD, estimate) | BOM |
 |---|---|---|
-| Budget | ~$95 | [bom/README.md](bom/README.md), `bom/bom_budget.csv` |
-| Intermediate | ~$235 | `bom/bom_intermediate.csv` |
-| Higher performance | ~$420 | `bom/bom_performance.csv` |
+| Budget | about $95 | [bom/README.md](bom/README.md), `bom/bom_budget.csv` |
+| Intermediate | about $235 | `bom/bom_intermediate.csv` |
+| Higher performance | about $420 | `bom/bom_performance.csv` |
 | Printed parts | a few dollars of filament | [bom/printed_parts.md](bom/printed_parts.md) |
 
 Prices are Canadian retail estimates, not quotes. Compatibility of every part with this truck is **unverified**.
@@ -112,7 +112,7 @@ ESP32 only logs data. No PLA is used in drivetrain, steering or suspension parts
 * No physical measurement or test of any kind; every number is an estimate.
 * Drag coefficients assumed; no CFD. Lift is not estimated.
 * Stock ratio, tyre size, wheelbase, track and mounting patterns are inferred or provisional.
-* Tyre growth, drivetrain shock loads, high-speed stability and aero lift are not modelled, and they govern above ~70 km/h.
+* Tyre growth, drivetrain shock loads, high-speed stability and aero lift are not modelled, and they govern above about 70 km/h.
 * Motor winding resistance, no-load current and power classes are typical values; thermal results are trends.
 
 ## License

@@ -21,9 +21,9 @@ Compile-checked with esp32 core 4.0.0 (82 % flash). Not yet run on hardware.
 
 1. **Battery voltage:** with a charged pack connected, compare the logged `V_batt` to a multimeter at the balance lead.
    Set `VREF_CAL = V_multimeter / V_logged` in the sketch and re-upload.
-2. **Temperatures:** both DS18B20s in a cup of ice water should read 0 +- 0.5 C. If the motor and ESC sensors are swapped,
+2. **Temperatures:** both DS18B20s in a cup of ice water should read 0 ± 0.5 °C. If the motor and ESC sensors are swapped,
    swap them physically (index 0 = motor).
-3. **IMU:** with the truck level and still, `az` should read ~1.00 g and `ax`, `ay` ~0. Note offsets in the logbook.
+3. **IMU:** with the truck level and still, `az` should read about 1.00 g and `ax`, `ay` about 0. Note offsets in the logbook.
 4. **GPS:** wait for >= 6 satellites; the sketch rejects single-sample speed jumps > 8 km/h when updating the maximum.
 
 ## Using the data

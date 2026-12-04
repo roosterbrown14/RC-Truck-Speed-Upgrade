@@ -6,7 +6,7 @@ physical tests). Chassis dimensions are provisional until the [measurement check
 
 ## 1. Objective
 
-Find out whether the advertised ~50 km/h of the DEERC 1/14 brushless 4x4 truck can be raised toward a 100 km/h design
+Find out whether the advertised about 50 km/h of the DEERC 1/14 brushless 4x4 truck can be raised toward a 100 km/h design
 target, what it would take, and whether the original chassis is a sensible platform for that speed.
 
 ## 2. Method
@@ -15,7 +15,7 @@ target, what it would take, and whether the original chassis is a sensible platf
 
 Steady-state and time-stepped longitudinal model, flat ground, no wind:
 
-* Resistance: `F = 0.5 rho Cd A v^2 + Crr m g`, rho = 1.20 kg/m^3.
+* Resistance: `F = 0.5 rho Cd A v^2 + Crr m g`, rho = 1.20 kg/m³.
 * Motor: `Kt = 60 / (2 pi Kv)`, `T = Kt (I - I0)`; terminal voltage = pack voltage minus the battery, ESC and winding I R
   drops; current capped by the ESC current-limit (punch) setting and the battery's burst rating.
 * Wheel force: `F = eta T G / r_wheel` (eta = drivetrain efficiency, G = total ratio).
@@ -31,9 +31,9 @@ Steady-state and time-stepped longitudinal model, flat ground, no wind:
 | **Power-limited speed** | Where the motor's available wheel force (after electrical losses) equals drag + rolling resistance. |
 | **Realistic speed** | Power-limited speed, additionally capped by the motor's short-burst power (2 x its continuous power class). |
 
-The burst factor 2.0 was **calibrated**, not assumed: it makes the stock motor on 3S reach ~68 km/h, consistent with the
+The burst factor 2.0 was **calibrated**, not assumed: it makes the stock motor on 3S reach about 68 km/h, consistent with the
 seller's "42+ mph with 3S" claim. The stock ratio (7.6 : 1) was inferred so the stock truck on 2S gives the advertised
-50 km/h. Both calibrations rely on marketing claims, so the absolute numbers carry roughly +-10-15 % uncertainty; the
+50 km/h. Both calibrations rely on marketing claims, so the absolute numbers carry roughly ±10-15 % uncertainty; the
 **comparisons** between configurations are more reliable than the absolute values.
 
 ### 2.3 Aerodynamics
@@ -43,7 +43,7 @@ coefficients are **assumed** from published ranges for bluff truck bodies (0.8-1
 and streamlined speed-run bodies (0.3-0.45). No CFD or wind-tunnel work was done; `tools/coastdown_fit.py` measures
 Cd x A from a coast-down log once the vehicle exists.
 
-| Shell | Cd (assumed) | A (CAD, m^2) | Cd A (m^2) | Drag at 100 km/h (N) | Aero power at 100 km/h (W) |
+| Shell | Cd (assumed) | A (CAD, m²) | Cd A (m²) | Drag at 100 km/h (N) | Aero power at 100 km/h (W) |
 |---|---|---|---|---|---|
 | baseline (monster truck) | 0.90 | 0.0241 | 0.0217 | 10.0 | 278 |
 | streamlined | 0.62 | 0.0187 | 0.0116 | 5.4 | 149 |
@@ -61,10 +61,10 @@ rear wing in the performance CAD is **not** in the drag figures; it would add dr
 | ESC | stock 45 A | stock (3S rating to verify) | Hobbywing WP 10BL60 G2 60 A | Hobbywing MAX10 G2 80 A |
 | Battery | 2S 2000 mAh Li-ion | 3S 2200 mAh LiPo | 3S 2200 mAh LiPo | 3S 3300 mAh HV LiPo |
 | Total ratio | 7.6 (inferred) | 6.3 | 5.4 | 4.6 |
-| Tyres | stock ~85 mm | stock | belted on-road 80 mm | belted on-road 80 mm, balanced |
+| Tyres | stock about 85 mm | stock | belted on-road 80 mm | belted on-road 80 mm, balanced |
 | Shell | baseline | streamlined | low drag | teardrop, lowered 8 mm |
 | Mass | 1726 g | 1811 g | 1876 g | 2106 g |
-| Upgrade cost (CAD, estimate) | 0 | ~95 | ~235 | ~420 |
+| Upgrade cost (CAD, estimate) | 0 | about 95 | about 235 | about 420 |
 
 ## 4. Results (estimates)
 
@@ -80,22 +80,22 @@ rear wing in the performance CAD is **not** in the drag figures; it would add dr
 | 0-100 km/h (s) | - | - | 6.3 | 5.0 |
 | Motor / ESC / battery after 5 min of passes (C) | 39 / 34 / 34 | 71 / 51 / 34 | 49 / 46 / 36 | 47 / 58 / 44 |
 
-The band varies Cd and Crr by +-30 %, drivetrain efficiency by +-5 points and battery resistance up to 2x.
+The band varies Cd and Crr by ±30 %, drivetrain efficiency by ±5 points and battery resistance up to 2×.
 
 ![Comparison](../charts/configuration_comparison.png)
 
 Key observations:
 
-1. **The power needed to hold 100 km/h is modest once the shell is right.** The stock body needs ~370 W at the motor
+1. **The power needed to hold 100 km/h is modest once the shell is right.** The stock body needs about 370 W at the motor
    shaft; the low-drag or teardrop shell cuts that to 110-130 W. Aerodynamics matter more than any single electrical
-   upgrade, which is why the budget configuration gains ~30 km/h from a 3S pack and a better shell alone.
-2. **The budget configuration is limited by the stock motor.** Its 62 W rating allows ~124 W in short bursts, and the
-   modelled motor temperature (~71 C) is close to the 80 C guideline. It is not a 100 km/h configuration.
-3. **Intermediate and higher-performance configurations reach 100 km/h on paper** (~109 and ~129 km/h) with margin,
+   upgrade, which is why the budget configuration gains about 30 km/h from a 3S pack and a better shell alone.
+2. **The budget configuration is limited by the stock motor.** Its 62 W rating allows about 124 W in short bursts, and the
+   modelled motor temperature (about 71 °C) is close to the 80 °C guideline. It is not a 100 km/h configuration.
+3. **Intermediate and higher-performance configurations reach 100 km/h on paper** (about 109 and about 129 km/h) with margin,
    on 3S only. 4S is not needed and is not recommended (charts: `voltage_vs_speed.png`).
 4. **Launches are current-limited, not traction-limited**, at the ESC punch settings used (30-60 A). Raising the current
    limit shortens 0-100 km/h times but increases drivetrain shock loads.
-5. Too tall a gear ratio does not help: past ~5 : 1 the 2845 motor runs out of power before reaching its gearing speed
+5. Too tall a gear ratio does not help: past about 5 : 1 the 2845 motor runs out of power before reaching its gearing speed
    (`subsystems/drivetrain/gear_ratio_vs_torque_and_speed.png`).
 
 ## 5. Limits that the speed model does not include
@@ -103,19 +103,19 @@ Key observations:
 The model says the **power** for 100 km/h is available. It cannot say the vehicle **survives** or **stays controllable**
 at 100 km/h. The following govern above roughly 70 km/h, and none of them is modelled:
 
-* **Tyres.** At 100 km/h an 80 mm tyre turns at ~6,600 rpm. Foam-insert monster-truck tyres balloon (the effective
+* **Tyres.** At 100 km/h an 80 mm tyre turns at about 6,600 rpm. Foam-insert monster-truck tyres balloon (the effective
   diameter grows, raising the speed and the load), lose contact patch and can delaminate. Only belted on-road tyres,
   balanced, are acceptable, and tyre growth is unmeasured.
 * **Stability.** A short wheelbase (190 mm, provisional) and a high CG make the truck sensitive to bumps and steering
-  inputs. At 100 km/h the minimum turn radius before sliding or rolling is ~90 m+ (`stability_rollover.png`). Lowering
+  inputs. At 100 km/h the minimum turn radius before sliding or rolling is about 90 m+ (`stability_rollover.png`). Lowering
   ride height 8 mm helps a little; it does not create an on-road car.
 * **Aerodynamic lift.** Bodies that are close to the ground and not sealed underneath can generate lift and become
   airborne at speed. No lift estimate is made here; the rear wing and a front splitter are the usual mitigations.
 * **Drivetrain durability.** Plastic diff gears, dogbones and small bearings in a 62 W truck are being asked to carry
-  5-10x the design power. Steady loads are small (~0.14 N m per wheel at launch), but impact loads (landing, curb strike,
+  5-10× the design power. Steady loads are small (about 0.14 N·m per wheel at launch), but impact loads (landing, curb strike,
   wheel hop) are not modelled and are the usual failure.
-* **Braking.** Kinetic energy at 100 km/h is ~0.8 kJ, 4x that at 50 km/h. Stopping from 100 km/h at 0.6 g takes ~66 m
-  plus ~14 m of reaction distance. The ESC's drag brake on a 4WD truck must be tested progressively.
+* **Braking.** Kinetic energy at 100 km/h is about 0.8 kJ, 4× that at 50 km/h. Stopping from 100 km/h at 0.6 g takes about 66 m
+  plus about 14 m of reaction distance. The ESC's drag brake on a 4WD truck must be tested progressively.
 * **Radio range and latency.** At 100 km/h the truck covers 28 m per second; a 1 s signal drop with no failsafe means
   28 m of uncontrolled travel.
 
@@ -134,7 +134,7 @@ Full table in [safety-and-failure-analysis.md](safety-and-failure-analysis.md). 
 
 ## 7. Conclusion: is the original chassis suitable?
 
-* **Up to ~70-80 km/h: yes, with care.** A 3S LiPo (if the ESC label confirms 3S), a streamlined shell and on-road tyres
+* **Up to about 70-80 km/h: yes, with care.** A 3S LiPo (if the ESC label confirms 3S), a streamlined shell and on-road tyres
   get the stock truck into the 70-85 km/h range at a cost of about $95-235 CAD. The stock motor becomes the limit.
 * **100 km/h: the power is achievable, the platform is not a good fit.** The intermediate and higher-performance
   configurations show the electrical system can reach 100+ km/h on 3S. But a monster-truck chassis with long-travel
@@ -162,4 +162,4 @@ Full table in [safety-and-failure-analysis.md](safety-and-failure-analysis.md). 
 2. Fit the telemetry logger; record stock top speed (3 passes each direction) and a coast-down.
 3. Run `tools/coastdown_fit.py`; replace assumed Cd A / Crr with measured values (label as MEASURED).
 4. Stage the budget upgrade; compare measured vs predicted speed and temperature.
-5. Decide on the platform for anything beyond ~80 km/h.
+5. Decide on the platform for anything beyond about 80 km/h.

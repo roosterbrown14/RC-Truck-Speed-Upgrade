@@ -23,22 +23,22 @@ battery before any work.
 
 10. Remove the stock motor and ESC. Note the motor mount hole spacing.
 11. Fit the 2845 3800 KV motor; check that its mount pattern matches (expected M3 at 16 / 19 mm, **unverified**). Fit a
-    pinion for ~5.4 : 1 total.
+    pinion for about 5.4 : 1 total.
 12. Print `esc_mounting_plate` (PLA/PETG). Fix the 10BL60 G2 ESC to it with double-sided tape; screw the plate to the
     chassis in the right-hand lane behind the servo (mounting layout drawing).
 13. Connect the motor phase wires (any order); if it runs backwards, swap two of them. Connect the receiver lead to
     the throttle channel.
 14. Calibrate the ESC throttle range with the transmitter (ESC manual). Program: LiPo, 3S auto, LVC 3.3 V/cell,
-    thermal cut-off on, punch / current limit low (~40 A equivalent) for first runs.
+    thermal cut-off on, punch / current limit low (about 40 A equivalent) for first runs.
 15. Print the `fan_mount_28mm_can` in PETG; clamp it on the rear 12 mm of the motor can; fit a 30 mm 5 V fan.
-16. Fit belted on-road tyres (~80 mm) on wheels with the stock hex; balance with putty.
+16. Fit belted on-road tyres (about 80 mm) on wheels with the stock hex; balance with putty.
 17. Fit the low-drag shell (as step 6). Cable-manage with `cable_clip_6mm`.
 
 ## C. Higher-performance configuration (in addition to B)
 
 18. Print `motor_adapter_3660_to_1-14` in PETG/ASA, 100 % infill. Measure both hole patterns on the real parts and edit
     the adapter before printing the final; replace with an aluminium copy once fit is confirmed.
-19. Fit the 3660SL 3700 KV with a 5 mm bore pinion of the stock gear module for ~4.6 : 1.
+19. Fit the 3660SL 3700 KV with a 5 mm bore pinion of the stock gear module for about 4.6 : 1.
 20. Fit the MAX10 G2 ESC across the chassis on its plate (it is too long to sit in line ahead of the servo).
 21. Print `battery_tray_3s_3300_hv`; fit the 3S HV pack.
 22. Fit metal diff gears / heavy dogbones if available for the chassis; stiffer springs, lower ride height 8 mm.

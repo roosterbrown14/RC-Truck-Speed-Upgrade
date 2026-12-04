@@ -1,6 +1,6 @@
 # Safety, failure analysis, braking, steering, failsafe and thermal protection
 
-An RC car at 100 km/h carries ~0.8 kJ of kinetic energy, about the same as a 2 kg rock dropped from 40 m. Treat
+An RC car at 100 km/h carries about 0.8 kJ of kinetic energy, about the same as a 2 kg rock dropped from 40 m. Treat
 high-speed runs as a hazardous activity.
 
 ## Ground rules
@@ -33,23 +33,23 @@ steering signals.
 ## Thermal protection
 
 * Enable the ESC's thermal cut-off and low-voltage cut-off (3.3-3.4 V per cell for LiPo).
-* Log motor and ESC temperatures with the telemetry DS18B20s. Stop the session if the motor exceeds **80 C** or the ESC
-  exceeds **90 C**, or if a LiPo is too hot to hold comfortably (~60 C).
+* Log motor and ESC temperatures with the telemetry DS18B20s. Stop the session if the motor exceeds **80 °C** or the ESC
+  exceeds **90 °C**, or if a LiPo is too hot to hold comfortably (about 60 °C).
 * Allow 5 minutes between speed runs for the budget configuration (stock 62 W motor is over-driven).
 
 ## Braking considerations
 
 * ESC brake strength: start at 25-50 % and test from 30 km/h before using it from higher speed.
 * 4WD braking through the diffs can lock the lighter rear end and spin the car; brake in a straight line.
-* Budget for stopping distance: from 100 km/h at 0.6 g, ~66 m plus ~14 m reaction distance. The run line plus the
+* Budget for stopping distance: from 100 km/h at 0.6 g, about 66 m plus about 14 m reaction distance. The run line plus the
   stopping zone must fit inside the closed area with margin.
 
 ## Steering considerations
 
 * Use the transmitter's **steering dual-rate at 30-50 %** for speed runs; full lock at speed flips the truck.
 * Steering servo spec is unknown: a weak servo can be back-driven by bump steer at speed. Check servo saver stiffness.
-* Set slight toe-in at the front (1-2 degrees) for straight-line stability; this needs the stock arms to permit it.
-* Never turn at full speed: lift off first. At 100 km/h the minimum turn radius before sliding or rolling is ~90 m.
+* Set slight toe-in at the front (1-2°) for straight-line stability; this needs the stock arms to permit it.
+* Never turn at full speed: lift off first. At 100 km/h the minimum turn radius before sliding or rolling is about 90 m.
 
 ## Failure modes and effects (FMEA, qualitative)
 
@@ -77,5 +77,5 @@ judgment, not measured data.
 Printed PLA is only used for low-load, low-temperature parts: battery tray, telemetry box, GPS mast, cable clips,
 shell buck. Parts near the motor or carrying motor loads (fan clamp, motor adapter) are specified in PETG / ASA, and
 the motor adapter is intended to be replaced by aluminium after fit-checking. No drivetrain or suspension part is
-printed. Printed body shells are heavy (PLA ~150 g) and shatter in a crash; a vacuum-formed polycarbonate shell over
+printed. Printed body shells are heavy (PLA about 150 g) and shatter in a crash; a vacuum-formed polycarbonate shell over
 the printed buck is the recommended final form.

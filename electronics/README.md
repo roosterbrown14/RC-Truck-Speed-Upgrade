@@ -15,10 +15,10 @@
 
 | Path | Voltage | Current (peak, model) | Wire / connector |
 |---|---|---|---|
-| Battery -> ESC | 3S, 12.6 V max | 30-60 A depending on config | 12 AWG silicone, XT60 |
-| ESC -> motor | 3-phase | same | 14 AWG, 3.5 mm bullets |
-| ESC BEC -> RX / servo | 6 V | < 3 A | stock lead |
-| BEC -> telemetry | 5 V via buck | < 0.3 A | 22 AWG |
+| Battery → ESC | 3S, 12.6 V max | 30-60 A depending on config | 12 AWG silicone, XT60 |
+| ESC → motor | 3-phase | same | 14 AWG, 3.5 mm bullets |
+| ESC BEC → RX / servo | 6 V | < 3 A | stock lead |
+| BEC → telemetry | 5 V via buck | < 0.3 A | 22 AWG |
 
 Wire sizes are typical recommendations; follow the ESC manual.
 

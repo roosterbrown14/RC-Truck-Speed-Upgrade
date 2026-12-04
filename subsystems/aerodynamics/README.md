@@ -3,7 +3,7 @@
 Four body-shell concepts, parametric lofts in `rclib/cadparts.py` (`SHELLS`, `shell`, `shell_half`). Frontal area is
 measured from the CAD silhouette of the assembled vehicle; **Cd is assumed** from published ranges (no CFD).
 
-| Shell | Concept | Cd (assumed) | A (CAD, m^2) | Drag 100 km/h (N) | Stability | Cooling | Manufacturing |
+| Shell | Concept | Cd (assumed) | A (CAD, m²) | Drag 100 km/h (N) | Stability | Cooling | Manufacturing |
 |---|---|---|---|---|---|---|---|
 | baseline | stock-style monster-truck box | 0.90 | 0.0241 | 10.0 | high drag, lifts at speed | open, good | stock polycarbonate |
 | streamlined | rounded nose, sloped rear | 0.62 | 0.0187 | 5.4 | better; still open underneath | good | 2 printed halves or vac-formed |
@@ -24,6 +24,6 @@ in one piece), `stl/shell_joiner_strip.stl`, matching `step/`. Data: `shells.csv
 | shell halves | PETG preferred (PLA ok for a buck) | open side down | 0.24 mm | 2 | 0 % | tree supports under the roof only |
 | joiner strip | PLA / PETG | flat | 0.2 mm | 3 | 40 % | none |
 
-Printed shells weigh ~120-180 g and shatter in a crash; for running, vacuum-form 0.75 mm polycarbonate over the printed
+Printed shells weigh about 120-180 g and shatter in a crash; for running, vacuum-form 0.75 mm polycarbonate over the printed
 half as a buck. Shells are 1.2 mm thick and have arch cut-outs, driveshaft slots, post holes on the shock towers, a
 42 mm GPS-mast hole and (all) holes for the optional wing uprights.
